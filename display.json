@@ -1,0 +1,13 @@
+{
+  "id": "Reverb",
+  "name": "Reverb & Varc",
+  "icon": "\ud83c\udf0a",
+  "group": "Pipeline",
+  "subGroup": "01 \u00b7 Event",
+  "kind": "web",
+  "class": "execution",
+  "description": "EVENT: REVERB & VARC \u2014 Virtual Acoustic Space Remote, impulse response DSP engine (oaReverb), room/hall/plate program library (oaReverbPrograms), and spatial decay processor.",
+  "topic": "APK.audio/Gui/Display/Reverb",
+  "autostart": false,
+  "app": "APK:Softapps/AUDIO.Reverb/index.html"
+}
