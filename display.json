@@ -9,5 +9,5 @@
   "description": "EVENT: REVERB & VARC \u2014 Virtual Acoustic Space Remote, impulse response DSP engine (oaReverb), room/hall/plate program library (oaReverbPrograms), and spatial decay processor.",
   "topic": "APK.audio/Gui/Display/Reverb",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO.Reverb/index.html"
+  "app": "APK:Softapps/AUDIO/AUDIO.Reverb/index.html"
 }
