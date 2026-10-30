@@ -1,13 +1,14 @@
 {
   "id": "Reverb",
   "name": "Reverb & Varc",
-  "icon": "\ud83c\udf0a",
+  "icon": "🌊",
   "group": "Pipeline",
-  "subGroup": "01 \u00b7 Event",
+  "subGroup": "01 · Event",
   "kind": "web",
   "class": "execution",
-  "description": "EVENT: REVERB & VARC \u2014 Virtual Acoustic Space Remote, impulse response DSP engine (oaReverb), room/hall/plate program library (oaReverbPrograms), and spatial decay processor.",
-  "topic": "APK.audio/Gui/Display/Reverb",
+  "description": "EVENT: REVERB & VARC — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The reverb and its program library runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/Effects/Reverb/oaReverb.js).",
   "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.Reverb/index.html"
+  "app": "APK:Softapps/AUDIO/AUDIO.Reverb/index.html",
+  "entry": "index.html",
+  "tech": "web"
 }
