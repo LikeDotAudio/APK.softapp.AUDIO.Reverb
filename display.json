@@ -1,14 +1,8 @@
 {
-  "id": "Reverb",
   "name": "Reverb & Varc",
   "icon": "🌊",
   "group": "Pipeline",
   "subGroup": "01 · Event",
-  "kind": "web",
-  "class": "execution",
-  "description": "EVENT: REVERB & VARC — PLACEHOLDER: no interface or engine in this repo yet, and its page says so. The reverb and its program library runs today inside AUDIO.Sampler (AUDIO.Sampler/libControl/Effects/Reverb/oaReverb.js).",
-  "autostart": false,
-  "app": "APK:Softapps/AUDIO/AUDIO.Reverb/index.html",
-  "entry": "index.html",
-  "tech": "web"
+  "description": "EVENT: REVERB & VARC — a pointer: this tile opens AUDIO.Sampler, the home of the convolution reverbs and the VARC program panel (look for the reverb send / VARC panel in the effects rack). Nothing is built in this repo.",
+  "app": "APK:Softapps/AUDIO/AUDIO.Sampler/index.html"
 }
